@@ -45,19 +45,51 @@
 </header>
 
 
-<main id="main" class="wrap">
-  <nav class="breadcrumb" aria-label="Fil d&#39;Ariane">
+<main id="main">
+  <section class="hero site-hero hero-cover">
+    <img class="hero-bg" src="../images/bouilland-vignette-704.jpg" srcset="../images/bouilland-vignette-704.jpg 704w" sizes="100vw" width="704" height="1472" alt="" fetchpriority="high">
+    <div class="hero-text">
+      <nav class="breadcrumb" aria-label="Fil d&#39;Ariane">
     <ol>
       <li><a href="../index.html">Accueil</a></li>
       <li aria-current="page">Bouilland</li>
     </ol>
   </nav>
-  <header class="site-head">
-    <h1>Bouilland</h1>
-    <p class="meta">14 secteurs · 246 voies</p>
+      <h1>Bouilland</h1>
+      <ul class="hero-stats" aria-label="En chiffres">
+        <li><strong>14</strong> secteurs</li>
+        <li><strong>246</strong> voies</li>
+        <li><strong>2 – 9</strong></li>
+      </ul>
+      <p class="hero-actions"><a class="button" href="../bouilland/les-topos-du-pncc-bouilland.pdf" download type="application/pdf">Télécharger le PDF du site <span class="pdf-size">(9 Mo)</span></a>
+        <a class="button ghost" href="https://www.openstreetmap.org/?mlat=47.10000&amp;mlon=4.78000#map=14/47.10000/4.78000" rel="noopener noreferrer">Voir sur la carte</a></p>
+    </div>
+  </section>
+
+  <div class="wrap">
+  
+  <div class="facts">
     
-    <p class="site-actions"><a class="button" href="../bouilland/les-topos-du-pncc-bouilland.pdf" download type="application/pdf">Télécharger le PDF du site <span class="pdf-size">(9 Mo)</span></a> <a class="button secondary" href="https://www.openstreetmap.org/?mlat=47.10000&amp;mlon=4.78000#map=14/47.10000/4.78000" rel="noopener noreferrer">Voir sur la carte</a></p>
-  </header>
+    <section class="fact" aria-labelledby="fact-orient">
+      <h2 id="fact-orient">Orientation</h2>
+      <ul class="orients"><li><strong>Ouest</strong> <span class="note">1 secteur</span></li></ul>
+    </section>
+    <section class="fact fact-grades" aria-labelledby="fact-grades">
+      <h2 id="fact-grades">Cotations</h2>
+      <ul class="grade-cols" role="img" aria-label="1×2 6×3 12×4 36×5 103×6 68×7 12×8 1×9 7×? ">
+        <li><span class="gc-col"><span class="gc-n">1</span><span class="gc-bar" style="--h:1;background:#cfff88"></span></span><span class="gc-band">2</span></li>
+        <li><span class="gc-col"><span class="gc-n">6</span><span class="gc-bar" style="--h:6;background:#e7b9ff"></span></span><span class="gc-band">3</span></li>
+        <li><span class="gc-col"><span class="gc-n">12</span><span class="gc-bar" style="--h:12;background:#f1d750"></span></span><span class="gc-band">4</span></li>
+        <li><span class="gc-col"><span class="gc-n">36</span><span class="gc-bar" style="--h:35;background:#008000"></span></span><span class="gc-band">5</span></li>
+        <li><span class="gc-col"><span class="gc-n">103</span><span class="gc-bar" style="--h:100;background:#0055d4"></span></span><span class="gc-band">6</span></li>
+        <li><span class="gc-col"><span class="gc-n">68</span><span class="gc-bar" style="--h:66;background:#ff6600"></span></span><span class="gc-band">7</span></li>
+        <li><span class="gc-col"><span class="gc-n">12</span><span class="gc-bar" style="--h:12;background:#800000"></span></span><span class="gc-band">8</span></li>
+        <li><span class="gc-col"><span class="gc-n">1</span><span class="gc-bar" style="--h:1;background:#720072"></span></span><span class="gc-band">9</span></li>
+        <li><span class="gc-col"><span class="gc-n">7</span><span class="gc-bar" style="--h:7;background:#cccccc"></span></span><span class="gc-band">?</span></li>
+      </ul>
+    </section>
+  </div>
+  
 
   
 
@@ -232,6 +264,7 @@
     </ul>
     <p><a class="button" href="../voies.html">Toutes les voies</a></p>
   </section>
+  </div>
 </main>
 
 <footer class="site-footer">
