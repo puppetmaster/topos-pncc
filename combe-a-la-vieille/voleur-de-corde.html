@@ -33,7 +33,7 @@
 <script src="../assets/topo.js" defer></script>
 
 </head>
-<body class="sector">
+<body class="sector" data-layout="trail" data-badge="square">
 <a class="skip" href="#main">Aller au contenu</a>
 <header class="site-header">
   <a class="brand" href="../index.html" title="Les topos du PNCC">Les topos du PNCC</a>
@@ -46,7 +46,7 @@
           <li><a href="../arcenant/index.html"><span class="nav-name">Arcenant</span><span class="nav-meta">13 secteurs · 182 voies</span></a></li>
           <li><a href="../bouilland/index.html"><span class="nav-name">Bouilland</span><span class="nav-meta">14 secteurs · 249 voies</span></a></li>
           <li><a href="../chatelet/index.html"><span class="nav-name">Le Châtelet</span><span class="nav-meta">11 secteurs · 155 voies</span></a></li>
-          <li><a href="../combe-a-la-vieille/index.html" aria-current="page"><span class="nav-name">Combe à la Vieille</span><span class="nav-meta">8 secteurs · 234 voies</span></a></li>
+          <li><a href="../combe-a-la-vieille/index.html" aria-current="page"><span class="nav-name">Combe à la Vieille</span><span class="nav-meta">8 secteurs · 237 voies</span></a></li>
           
         </ul>
         <a class="nav-panel-index" href="../voies.html">Toutes les voies →</a>
@@ -64,7 +64,7 @@
 
 
 <main id="main" class="wrap wide" data-see-in-list="Voir dans la liste" data-zoom-labels="Fermer|Zoomer|Dézoomer">
-  
+  <svg class="belay-sprite" aria-hidden="true" focusable="false"><symbol id="bel-chaine" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#222222" stroke="#222222" stroke-width="2.2"/><circle cx="12" cy="12" r="4.8" fill="none" stroke="#ffffff" stroke-width="2.2"/></symbol></svg>
   <nav class="breadcrumb" aria-label="Fil d&#39;Ariane">
     <ol>
       <li><a href="../index.html">Accueil</a></li>
@@ -83,6 +83,7 @@
     <p class="meta">23 voies</p>
     <div class="description"><p>Un mur raide, parfois en léger dévers, parsemé de sections intenses, ce qui génère un cocktail génial de technique et de résistance sur un rocher parfois splendide…</p>
 </div>
+    
   </header>
 
   <div class="chips" role="group" aria-label="Filtrer par cotation" data-chips>
@@ -108,18 +109,47 @@
       <img src="../images/combe-a-la-vieille-voleur-de-corde-voleur-de-corde-1387.jpg" srcset="../images/combe-a-la-vieille-voleur-de-corde-voleur-de-corde-800.jpg 800w, ../images/combe-a-la-vieille-voleur-de-corde-voleur-de-corde-1387.jpg 1387w" sizes="(min-width: 1250px) 1200px, 100vw" width="1387" height="839" alt="Voleur de Corde — Photo" fetchpriority="high">
       <svg class="overlay" viewBox="0 0 1000 605" preserveAspectRatio="none" aria-hidden="true" focusable="false">
         
+        <g class="line" data-route="voie-1" data-band="7" style="--c:#ff6600;--h:#ffffff"><path class="halo" d="M125.6 524.1 C128.2 514.3 132.2 504.3 133.5 494.7 C134.7 485.8 135.9 477.1 133.6 468.4 C131.1 458.7 119.9 448.4 117.4 439.7 C115.5 433.3 116.0 428.3 116.4 421.9 C116.9 414.5 118.6 407.0 121.2 397.9 C124.8 385.2 129.7 364.0 137.4 353.4 C143.3 345.3 153.2 342.3 159.2 336.4 C164.2 331.6 168.9 328.0 171.5 321.4 C175.0 312.7 173.8 299.2 174.0 287.0 C174.3 273.4 172.6 256.0 172.5 243.5 C172.4 234.0 171.4 226.2 173.0 218.5 C174.5 211.2 180.3 204.8 181.2 198.1 C182.1 192.0 180.7 186.4 179.3 180.0 C177.6 172.5 173.7 164.1 170.9 156.1"/><path class="stroke" d="M125.6 524.1 C128.2 514.3 132.2 504.3 133.5 494.7 C134.7 485.8 135.9 477.1 133.6 468.4 C131.1 458.7 119.9 448.4 117.4 439.7 C115.5 433.3 116.0 428.3 116.4 421.9 C116.9 414.5 118.6 407.0 121.2 397.9 C124.8 385.2 129.7 364.0 137.4 353.4 C143.3 345.3 153.2 342.3 159.2 336.4 C164.2 331.6 168.9 328.0 171.5 321.4 C175.0 312.7 173.8 299.2 174.0 287.0 C174.3 273.4 172.6 256.0 172.5 243.5 C172.4 234.0 171.4 226.2 173.0 218.5 C174.5 211.2 180.3 204.8 181.2 198.1 C182.1 192.0 180.7 186.4 179.3 180.0 C177.6 172.5 173.7 164.1 170.9 156.1"/><path class="hit" d="M125.6 524.1 C128.2 514.3 132.2 504.3 133.5 494.7 C134.7 485.8 135.9 477.1 133.6 468.4 C131.1 458.7 119.9 448.4 117.4 439.7 C115.5 433.3 116.0 428.3 116.4 421.9 C116.9 414.5 118.6 407.0 121.2 397.9 C124.8 385.2 129.7 364.0 137.4 353.4 C143.3 345.3 153.2 342.3 159.2 336.4 C164.2 331.6 168.9 328.0 171.5 321.4 C175.0 312.7 173.8 299.2 174.0 287.0 C174.3 273.4 172.6 256.0 172.5 243.5 C172.4 234.0 171.4 226.2 173.0 218.5 C174.5 211.2 180.3 204.8 181.2 198.1 C182.1 192.0 180.7 186.4 179.3 180.0 C177.6 172.5 173.7 164.1 170.9 156.1"/></g>
+        
+        
+        
+        
+        <g class="line" data-route="voie-2" data-band="7" style="--c:#ff6600;--h:#ffffff"><path class="halo" d="M238.7 534.0 C240.8 480.1 235.3 421.4 247.2 368.5 C256.3 328.1 282.5 349.0 281.3 332.0 C279.4 305.0 280.7 273.0 280.1 256.4"/><path class="stroke" d="M238.7 534.0 C240.8 480.1 235.3 421.4 247.2 368.5 C256.3 328.1 282.5 349.0 281.3 332.0 C279.4 305.0 280.7 273.0 280.1 256.4"/><path class="hit" d="M238.7 534.0 C240.8 480.1 235.3 421.4 247.2 368.5 C256.3 328.1 282.5 349.0 281.3 332.0 C279.4 305.0 280.7 273.0 280.1 256.4"/></g>
+        
+        
+        
+        
+        <g class="line" data-route="voie-3" data-band="8" style="--c:#800000;--h:#ffffff"><path class="halo" d="M287.5 534.6 C287.5 522.3 287.6 511.3 287.5 497.6 C287.3 480.5 287.1 458.0 286.4 440.0 C285.8 424.0 286.3 406.1 283.7 394.7 C282.0 387.4 278.6 382.5 276.6 377.5 C275.0 373.5 273.7 370.9 272.6 366.7 C271.2 361.0 268.1 352.3 269.7 346.4 C271.2 340.8 277.4 336.8 281.3 332.0"/><path class="stroke" d="M287.5 534.6 C287.5 522.3 287.6 511.3 287.5 497.6 C287.3 480.5 287.1 458.0 286.4 440.0 C285.8 424.0 286.3 406.1 283.7 394.7 C282.0 387.4 278.6 382.5 276.6 377.5 C275.0 373.5 273.7 370.9 272.6 366.7 C271.2 361.0 268.1 352.3 269.7 346.4 C271.2 340.8 277.4 336.8 281.3 332.0"/><path class="hit" d="M287.5 534.6 C287.5 522.3 287.6 511.3 287.5 497.6 C287.3 480.5 287.1 458.0 286.4 440.0 C285.8 424.0 286.3 406.1 283.7 394.7 C282.0 387.4 278.6 382.5 276.6 377.5 C275.0 373.5 273.7 370.9 272.6 366.7 C271.2 361.0 268.1 352.3 269.7 346.4 C271.2 340.8 277.4 336.8 281.3 332.0"/></g>
+        <g class="line common" data-route="voie-3" data-band="8" style="--c:#ff6600;--h:#ffffff"><path class="halo" d="M281.3 332.0 C279.4 305.0 280.7 273.0 280.1 256.4"/><path class="stroke" d="M281.3 332.0 C279.4 305.0 280.7 273.0 280.1 256.4"/></g>
+        
+        
+        
+        
         
       </svg>
       
       
+      <span class="grade-tag" data-route="voie-1" data-band="7" style="left:16.410%;top:52.250%;--c:#ff6600;--h:#ffffff" aria-hidden="true">7a&#43;</span>
+      <span class="grade-tag" data-route="voie-2" data-band="7" style="left:24.391%;top:63.801%;--c:#ff6600;--h:#ffffff" aria-hidden="true">7a&#43;</span>
+      <span class="grade-tag" data-route="voie-3" data-band="8" style="left:28.612%;top:71.042%;--c:#800000;--h:#ffffff" aria-hidden="true">8a&#43;</span>
       
       
+      
+      <svg class="relay" data-route="voie-1" data-band="7" data-belay="chaine" style="left:17.090%;top:25.800%" aria-hidden="true" focusable="false"><use href="#bel-chaine"/></svg>
+      <a class="badge" href="#voie-1" data-route="voie-1" data-band="7" style="left:12.530%;top:88.860%;--c:#ff6600;--h:#ffffff" aria-label="voie 1 — La bambée">1</a>
+      
+      <svg class="relay" data-route="voie-2" data-band="7" data-belay="chaine" style="left:28.010%;top:42.380%" aria-hidden="true" focusable="false"><use href="#bel-chaine"/></svg>
+      <a class="badge" href="#voie-2" data-route="voie-2" data-band="7" style="left:23.890%;top:90.630%;--c:#ff6600;--h:#ffffff" aria-label="voie 2 — La scala">2</a>
+      
+      
+      <a class="badge" href="#voie-3" data-route="voie-3" data-band="8" style="left:28.750%;top:88.370%;--c:#800000;--h:#ffffff" aria-label="voie 3 — Je suis Draba">3</a>
       
       
       
       <button type="button" class="zoom-btn js-only" data-zoom hidden aria-label="Agrandir la photo" title="Agrandir la photo"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
     </div>
     
+    <p class="legend-link"><a href="../legende.html">Légende</a></p>
     
     
   </figure>
@@ -127,12 +157,12 @@
 
   </div>
   <div class="sector-list">
-  
+  <p class="hint js-only"><span class="hint-touch">Touchez une voie pour voir ses infos, appui long pour la retrouver dans la liste.</span><span class="hint-fine">Survolez une voie pour voir ses infos, cliquez pour la mettre en évidence.</span></p>
 
   <div class="routes-area">
   <ol class="routes">
     
-    <li class="route" id="voie-1" data-route="voie-1" data-band="7" style="--c:#ff6600;--t:#000000">
+    <li class="route has-line" id="voie-1" data-route="voie-1" data-uid="vd6p33vivqo6" data-band="7" style="--c:#ff6600;--t:#000000">
       <div class="route-head">
         <span class="route-num">1</span>
         <h2 class="route-name">La bambée</h2>
@@ -144,7 +174,7 @@
       <p class="route-foot"><span class="route-meta">36 m</span><span class="route-opener">Jean-Yves Salin</span></p>
     </li>
 
-    <li class="route" id="voie-1bis" data-route="voie-1bis" data-band="?" style="--c:#cccccc;--t:#000000">
+    <li class="route" id="voie-1bis" data-route="voie-1bis" data-uid="vabds76pgal7" data-band="?" style="--c:#cccccc;--t:#000000">
       <div class="route-head">
         <span class="route-num">1bis</span>
         <h2 class="route-name">Bambée Directe</h2>
@@ -156,7 +186,7 @@
       <p class="route-foot"><span class="route-opener">Jean-Yves Salin</span></p>
     </li>
 
-    <li class="route" id="voie-2" data-route="voie-2" data-band="7" style="--c:#ff6600;--t:#000000">
+    <li class="route has-line" id="voie-2" data-route="voie-2" data-uid="vf7kvzyvgy4j" data-band="7" style="--c:#ff6600;--t:#000000">
       <div class="route-head">
         <span class="route-num">2</span>
         <h2 class="route-name">La scala</h2>
@@ -168,7 +198,7 @@
       <p class="route-foot"><span class="route-opener">Gilles Deschamps</span></p>
     </li>
 
-    <li class="route" id="voie-3" data-route="voie-3" data-band="8" style="--c:#800000;--t:#ffffff">
+    <li class="route has-line" id="voie-3" data-route="voie-3" data-uid="v7w5vdpxkbws" data-band="8" style="--c:#800000;--t:#ffffff">
       <div class="route-head">
         <span class="route-num">3</span>
         <h2 class="route-name">Je suis Draba</h2>
@@ -180,7 +210,7 @@
       <p class="route-foot"><span class="route-opener">Jean-Yves Salin</span></p>
     </li>
 
-    <li class="route" id="voie-4" data-route="voie-4" data-band="7" style="--c:#ff6600;--t:#000000">
+    <li class="route" id="voie-4" data-route="voie-4" data-uid="vdgly6m7fxxi" data-band="7" style="--c:#ff6600;--t:#000000">
       <div class="route-head">
         <span class="route-num">4</span>
         <h2 class="route-name">Pop music</h2>
@@ -192,7 +222,7 @@
       <p class="route-foot"><span class="route-opener">Jean-Yves Salin</span></p>
     </li>
 
-    <li class="route" id="voie-5" data-route="voie-5" data-band="7" style="--c:#ff6600;--t:#000000">
+    <li class="route" id="voie-5" data-route="voie-5" data-uid="vvuqolr4phx4" data-band="7" style="--c:#ff6600;--t:#000000">
       <div class="route-head">
         <span class="route-num">5</span>
         <h2 class="route-name">Le tour est joué</h2>
@@ -204,7 +234,7 @@
       <p class="route-foot"><span class="route-opener">Luc Pillet, Jean-Yves Salin</span></p>
     </li>
 
-    <li class="route" id="voie-6" data-route="voie-6" data-band="7" style="--c:#ff6600;--t:#000000">
+    <li class="route" id="voie-6" data-route="voie-6" data-uid="vofsgxnofmh7" data-band="7" style="--c:#ff6600;--t:#000000">
       <div class="route-head">
         <span class="route-num">6</span>
         <h2 class="route-name">La voie sacrée</h2>
@@ -216,7 +246,7 @@
       <p class="route-foot"><span class="route-opener">Jean-Yves Salin</span></p>
     </li>
 
-    <li class="route" id="voie-7" data-route="voie-7" data-band="7" style="--c:#ff6600;--t:#000000">
+    <li class="route" id="voie-7" data-route="voie-7" data-uid="vpfsz562x75k" data-band="7" style="--c:#ff6600;--t:#000000">
       <div class="route-head">
         <span class="route-num">7</span>
         <h2 class="route-name">Nickel chrome</h2>
@@ -228,7 +258,7 @@
       <p class="route-foot"><span class="route-opener">Jean-Yves Salin</span></p>
     </li>
 
-    <li class="route" id="voie-8" data-route="voie-8" data-band="7" style="--c:#ff6600;--t:#000000">
+    <li class="route" id="voie-8" data-route="voie-8" data-uid="vnqzdodofwil" data-band="7" style="--c:#ff6600;--t:#000000">
       <div class="route-head">
         <span class="route-num">8</span>
         <h2 class="route-name">Tolérance zéro</h2>
@@ -240,7 +270,7 @@
       <p class="route-foot"><span class="route-opener">Jean-Yves Salin</span></p>
     </li>
 
-    <li class="route" id="voie-9" data-route="voie-9" data-band="8" style="--c:#800000;--t:#ffffff">
+    <li class="route" id="voie-9" data-route="voie-9" data-uid="vl6rmhqyqw7k" data-band="8" style="--c:#800000;--t:#ffffff">
       <div class="route-head">
         <span class="route-num">9</span>
         <h2 class="route-name">Quintessence</h2>
@@ -252,7 +282,7 @@
       <p class="route-foot"><span class="route-opener">Jean-Yves Salin</span></p>
     </li>
 
-    <li class="route" id="voie-10" data-route="voie-10" data-band="7" style="--c:#ff6600;--t:#000000">
+    <li class="route" id="voie-10" data-route="voie-10" data-uid="vxj467ol2mu6" data-band="7" style="--c:#ff6600;--t:#000000">
       <div class="route-head">
         <span class="route-num">10</span>
         <h2 class="route-name">Comme un boomerang</h2>
@@ -264,7 +294,7 @@
       <p class="route-foot"><span class="route-opener">Jean-Yves Salin</span></p>
     </li>
 
-    <li class="route" id="voie-10b" data-route="voie-10b" data-band="8" style="--c:#800000;--t:#ffffff">
+    <li class="route" id="voie-10b" data-route="voie-10b" data-uid="v2rfb6ofvkfa" data-band="8" style="--c:#800000;--t:#ffffff">
       <div class="route-head">
         <span class="route-num">10b</span>
         <h2 class="route-name">Bac&#43;12</h2>
@@ -276,7 +306,7 @@
       <p class="route-foot"><span class="route-opener">Jean-Yves Salin</span></p>
     </li>
 
-    <li class="route" id="voie-11" data-route="voie-11" data-band="8" style="--c:#800000;--t:#ffffff">
+    <li class="route" id="voie-11" data-route="voie-11" data-uid="v7xbyuq62fso" data-band="8" style="--c:#800000;--t:#ffffff">
       <div class="route-head">
         <span class="route-num">11</span>
         <h2 class="route-name">Les grands espaces</h2>
@@ -288,7 +318,7 @@
       <p class="route-foot"><span class="route-opener">Jean-Yves Salin</span></p>
     </li>
 
-    <li class="route" id="voie-12" data-route="voie-12" data-band="7" style="--c:#ff6600;--t:#000000">
+    <li class="route" id="voie-12" data-route="voie-12" data-uid="vpwbuduajrte" data-band="7" style="--c:#ff6600;--t:#000000">
       <div class="route-head">
         <span class="route-num">12</span>
         <h2 class="route-name">Au nom de la loi</h2>
@@ -300,7 +330,7 @@
       <p class="route-foot"><span class="route-opener">Jean-Yves Salin</span></p>
     </li>
 
-    <li class="route" id="voie-13" data-route="voie-13" data-band="7" style="--c:#ff6600;--t:#000000">
+    <li class="route" id="voie-13" data-route="voie-13" data-uid="vytjll3kjd2o" data-band="7" style="--c:#ff6600;--t:#000000">
       <div class="route-head">
         <span class="route-num">13</span>
         <h2 class="route-name">Larguez les amarres</h2>
@@ -312,7 +342,7 @@
       <p class="route-foot"><span class="route-opener">Jean-Yves Salin</span></p>
     </li>
 
-    <li class="route" id="voie-14" data-route="voie-14" data-band="7" style="--c:#ff6600;--t:#000000">
+    <li class="route" id="voie-14" data-route="voie-14" data-uid="vxpacllhcv2m" data-band="7" style="--c:#ff6600;--t:#000000">
       <div class="route-head">
         <span class="route-num">14</span>
         <h2 class="route-name">L&#39;âme usée des bleausards</h2>
@@ -324,7 +354,7 @@
       <p class="route-foot"><span class="route-opener">Jean-Yves Salin</span></p>
     </li>
 
-    <li class="route" id="voie-15" data-route="voie-15" data-band="6" style="--c:#0055d4;--t:#ffffff">
+    <li class="route" id="voie-15" data-route="voie-15" data-uid="vpdax6wbt33l" data-band="6" style="--c:#0055d4;--t:#ffffff">
       <div class="route-head">
         <span class="route-num">15</span>
         <h2 class="route-name">Auprès de ma blonde</h2>
@@ -336,7 +366,7 @@
       <p class="route-foot"><span class="route-opener">Jean-Yves Salin</span></p>
     </li>
 
-    <li class="route" id="voie-16" data-route="voie-16" data-band="7" style="--c:#ff6600;--t:#000000">
+    <li class="route" id="voie-16" data-route="voie-16" data-uid="vnhj6yckc7be" data-band="7" style="--c:#ff6600;--t:#000000">
       <div class="route-head">
         <span class="route-num">16</span>
         <h2 class="route-name">Tonton Macou</h2>
@@ -348,7 +378,7 @@
       <p class="route-foot"><span class="route-opener">Gilles Deschamps, Jean-Yves Salin</span></p>
     </li>
 
-    <li class="route" id="voie-17" data-route="voie-17" data-band="7" style="--c:#ff6600;--t:#000000">
+    <li class="route" id="voie-17" data-route="voie-17" data-uid="vsnah3j6vdo6" data-band="7" style="--c:#ff6600;--t:#000000">
       <div class="route-head">
         <span class="route-num">17</span>
         <h2 class="route-name">Terre d&#39;aventure</h2>
@@ -360,7 +390,7 @@
       <p class="route-foot"><span class="route-opener">Jean-Yves Salin</span></p>
     </li>
 
-    <li class="route is-project" id="voie-17bis" data-route="voie-17bis" data-band="?" style="--c:#cccccc;--t:#000000">
+    <li class="route is-project" id="voie-17bis" data-route="voie-17bis" data-uid="va6vqfre5wl4" data-band="?" style="--c:#cccccc;--t:#000000">
       <div class="route-head">
         <span class="route-num">17bis</span>
         <h2 class="route-name">Projet</h2>
@@ -372,7 +402,7 @@
       <p class="route-foot"><span class="route-opener"></span></p>
     </li>
 
-    <li class="route" id="voie-18" data-route="voie-18" data-band="7" style="--c:#ff6600;--t:#000000">
+    <li class="route" id="voie-18" data-route="voie-18" data-uid="vxrr3stbvgei" data-band="7" style="--c:#ff6600;--t:#000000">
       <div class="route-head">
         <span class="route-num">18</span>
         <h2 class="route-name">Voleur de corde</h2>
@@ -384,7 +414,7 @@
       <p class="route-foot"><span class="route-opener">Gilles Deschamps</span></p>
     </li>
 
-    <li class="route is-project" id="voie-19" data-route="voie-19" data-band="?" style="--c:#cccccc;--t:#000000">
+    <li class="route is-project" id="voie-19" data-route="voie-19" data-uid="vrtfzvic5age" data-band="?" style="--c:#cccccc;--t:#000000">
       <div class="route-head">
         <span class="route-num">19</span>
         <h2 class="route-name">Projet</h2>
@@ -396,7 +426,7 @@
       <p class="route-foot"><span class="route-opener"></span></p>
     </li>
 
-    <li class="route is-project" id="voie-20" data-route="voie-20" data-band="?" style="--c:#cccccc;--t:#000000">
+    <li class="route is-project" id="voie-20" data-route="voie-20" data-uid="vrbp4v3rarmo" data-band="?" style="--c:#cccccc;--t:#000000">
       <div class="route-head">
         <span class="route-num">20</span>
         <h2 class="route-name">Projet</h2>
@@ -423,11 +453,26 @@
     
   </nav>
 </main>
+<dialog class="log-dialog" data-log-dialog aria-labelledby="log-title" data-l-open="Carnet" data-l-done="Faite" data-l-todo="À faire" data-l-error="Le carnet n&#39;a pas pu être enregistré : ce navigateur manque de place.">
+  <form method="dialog">
+    <h2 id="log-title"></h2>
+    <fieldset><legend class="sr-only">Carnet</legend>
+      <label><input type="radio" name="s" value="done"> Faite</label>
+      <label><input type="radio" name="s" value="todo"> À faire</label>
+      <label><input type="radio" name="s" value=""> Pas dans mon carnet</label>
+    </fieldset>
+    <label class="log-date">Date <input type="date" name="d"></label>
+    <label class="log-note">Note <textarea name="n" rows="3" maxlength="2000"></textarea></label>
+    <p class="log-private">Votre carnet reste sur cet appareil : personne d&#39;autre ne le voit.</p>
+    <p class="log-actions"><button type="button" class="button secondary" data-log-cancel>Annuler</button> <button type="submit" class="button">Enregistrer</button></p>
+  </form>
+</dialog>
 
 <footer class="site-footer">
   <p>Les topos du PNCC · Novembre 2026 · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
   <p><a href="../legende.html">Légende</a></p>
-  <p class="made-with">Réalisé avec <a href="https://github.com/puppetmaster/topos">croquis v0.25.0</a></p>
+  
+  <p class="made-with">Réalisé avec <a href="https://puppetmaster.github.io/topos/">croquis</a></p>
   <p class="offline" role="status" hidden data-offline data-wait="Mise en cache pour l&#39;usage hors ligne…" data-ready="Disponible hors ligne"></p>
 </footer>
 

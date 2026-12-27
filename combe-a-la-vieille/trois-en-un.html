@@ -33,7 +33,7 @@
 <script src="../assets/topo.js" defer></script>
 
 </head>
-<body class="sector">
+<body class="sector" data-layout="trail" data-badge="square">
 <a class="skip" href="#main">Aller au contenu</a>
 <header class="site-header">
   <a class="brand" href="../index.html" title="Les topos du PNCC">Les topos du PNCC</a>
@@ -46,7 +46,7 @@
           <li><a href="../arcenant/index.html"><span class="nav-name">Arcenant</span><span class="nav-meta">13 secteurs · 182 voies</span></a></li>
           <li><a href="../bouilland/index.html"><span class="nav-name">Bouilland</span><span class="nav-meta">14 secteurs · 249 voies</span></a></li>
           <li><a href="../chatelet/index.html"><span class="nav-name">Le Châtelet</span><span class="nav-meta">11 secteurs · 155 voies</span></a></li>
-          <li><a href="../combe-a-la-vieille/index.html" aria-current="page"><span class="nav-name">Combe à la Vieille</span><span class="nav-meta">8 secteurs · 234 voies</span></a></li>
+          <li><a href="../combe-a-la-vieille/index.html" aria-current="page"><span class="nav-name">Combe à la Vieille</span><span class="nav-meta">8 secteurs · 237 voies</span></a></li>
           
         </ul>
         <a class="nav-panel-index" href="../voies.html">Toutes les voies →</a>
@@ -64,7 +64,7 @@
 
 
 <main id="main" class="wrap wide" data-see-in-list="Voir dans la liste" data-zoom-labels="Fermer|Zoomer|Dézoomer">
-  
+  <svg class="belay-sprite" aria-hidden="true" focusable="false"><symbol id="bel-chaine" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#222222" stroke="#222222" stroke-width="2.2"/><circle cx="12" cy="12" r="4.8" fill="none" stroke="#ffffff" stroke-width="2.2"/></symbol></svg>
   <nav class="breadcrumb" aria-label="Fil d&#39;Ariane">
     <ol>
       <li><a href="../index.html">Accueil</a></li>
@@ -80,9 +80,10 @@
       <a class="next" href="petit-cirque.html" title="Secteur suivant : Petit Cirque">Petit Cirque →</a>
     </nav>
     </div>
-    <p class="meta">11 voies</p>
+    <p class="meta">15 voies</p>
     <div class="description"><p>Petit secteur de transition.</p>
 </div>
+    
   </header>
 
   <div class="chips" role="group" aria-label="Filtrer par cotation" data-chips>
@@ -107,44 +108,192 @@
     <div class="photo-wrap" style="aspect-ratio:1600 / 820;--ar:1.9492;--grade-scale:1;--badge-scale:1">
       <img src="../images/combe-a-la-vieille-trois-en-un-trois-en-un-1600.jpg" srcset="../images/combe-a-la-vieille-trois-en-un-trois-en-un-800.jpg 800w, ../images/combe-a-la-vieille-trois-en-un-trois-en-un-1600.jpg 1600w, ../images/combe-a-la-vieille-trois-en-un-trois-en-un-1805.jpg 1805w" sizes="(min-width: 1250px) 1200px, 100vw" width="1600" height="820" alt="3 en 1 — Photo" fetchpriority="high">
       <svg class="overlay" viewBox="0 0 1000 513" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <g class="annot-path s-sentier" style="--c:#7a4a12;--s:1"><path class="ap-halo" d="M206.9 445.2 C238.2 440.4 273.1 433.9 300.9 430.8 C322.9 428.3 341.1 427.6 360.4 426.5 C378.8 425.4 396.2 425.1 414.1 424.1 C432.0 423.1 451.7 421.1 467.7 420.5 C480.7 419.9 490.8 420.6 502.9 420.1 C515.8 419.5 528.7 418.1 542.7 417.1 C558.3 416.0 577.6 415.0 592.3 413.7 C604.1 412.7 616.6 413.8 624.2 410.2 C629.6 407.7 633.3 404.4 635.7 399.1 C639.2 391.5 631.8 369.0 637.3 366.2 C644.8 362.5 674.7 391.8 687.5 400.1 C695.3 405.2 698.7 410.2 706.5 412.0 C716.7 414.3 731.8 410.5 744.6 407.8 C758.2 405.0 778.4 403.6 785.9 395.1 C792.4 387.6 789.4 373.8 791.1 363.2"/><path class="ap" d="M206.9 445.2 C238.2 440.4 273.1 433.9 300.9 430.8 C322.9 428.3 341.1 427.6 360.4 426.5 C378.8 425.4 396.2 425.1 414.1 424.1 C432.0 423.1 451.7 421.1 467.7 420.5 C480.7 419.9 490.8 420.6 502.9 420.1 C515.8 419.5 528.7 418.1 542.7 417.1 C558.3 416.0 577.6 415.0 592.3 413.7 C604.1 412.7 616.6 413.8 624.2 410.2 C629.6 407.7 633.3 404.4 635.7 399.1 C639.2 391.5 631.8 369.0 637.3 366.2 C644.8 362.5 674.7 391.8 687.5 400.1 C695.3 405.2 698.7 410.2 706.5 412.0 C716.7 414.3 731.8 410.5 744.6 407.8 C758.2 405.0 778.4 403.6 785.9 395.1 C792.4 387.6 789.4 373.8 791.1 363.2"/></g>
+<g class="annot-path s-sentier" style="--c:#7a4a12;--s:1"><path class="ap-halo" d="M770.9 243.1 C767.4 232.0 764.0 221.0 760.5 210.0"/><path class="ap" d="M770.9 243.1 C767.4 232.0 764.0 221.0 760.5 210.0"/></g>
+
+        <g class="line" data-route="voie-0" data-band="?" style="--c:#cccccc;--h:#1a1a1a"><path class="halo dotted" d="M214.9 442.5 C215.0 436.6 215.0 430.7 215.1 424.8"/><path class="stroke dotted" d="M214.9 442.5 C215.0 436.6 215.0 430.7 215.1 424.8"/><path class="hit" d="M214.9 442.5 C215.0 436.6 215.0 430.7 215.1 424.8"/></g>
+        
+        
+        
+        
+        <g class="line" data-route="voie-1" data-band="6" style="--c:#0055d4;--h:#ffffff"><path class="halo" d="M374.4 427.9 C368.1 417.7 358.4 407.9 355.6 397.3 C353.1 387.6 356.4 377.4 356.7 367.3 C357.0 356.9 358.1 347.0 357.5 335.6 C356.8 322.3 353.2 305.8 351.6 292.5 C350.2 281.2 349.6 272.4 348.3 260.9 C346.7 247.3 344.4 228.6 342.6 216.1 C341.3 207.2 340.2 200.7 339.0 193.0"/><path class="stroke" d="M374.4 427.9 C368.1 417.7 358.4 407.9 355.6 397.3 C353.1 387.6 356.4 377.4 356.7 367.3 C357.0 356.9 358.1 347.0 357.5 335.6 C356.8 322.3 353.2 305.8 351.6 292.5 C350.2 281.2 349.6 272.4 348.3 260.9 C346.7 247.3 344.4 228.6 342.6 216.1 C341.3 207.2 340.2 200.7 339.0 193.0"/><path class="hit" d="M374.4 427.9 C368.1 417.7 358.4 407.9 355.6 397.3 C353.1 387.6 356.4 377.4 356.7 367.3 C357.0 356.9 358.1 347.0 357.5 335.6 C356.8 322.3 353.2 305.8 351.6 292.5 C350.2 281.2 349.6 272.4 348.3 260.9 C346.7 247.3 344.4 228.6 342.6 216.1 C341.3 207.2 340.2 200.7 339.0 193.0"/></g>
+        
+        
+        
+        
+        <g class="line" data-route="voie-2" data-band="?" style="--c:#cccccc;--h:#1a1a1a"><path class="halo dotted" d="M434.1 423.8 C432.8 410.8 431.2 397.5 430.3 385.0 C429.5 373.1 428.2 361.0 428.8 350.3 C429.3 340.9 430.1 332.6 433.0 324.1 C436.1 315.1 441.8 305.7 447.4 298.1 C452.6 291.0 460.5 286.6 465.2 279.6 C469.9 272.6 474.3 264.0 475.6 256.3 C476.8 249.4 476.4 242.9 474.1 236.0 C471.2 227.3 462.8 217.5 457.1 209.3 C451.9 201.8 445.3 195.9 441.4 188.4 C437.6 181.1 435.3 173.4 433.6 164.9 C431.7 155.3 432.3 144.1 431.6 133.7"/><path class="stroke dotted" d="M434.1 423.8 C432.8 410.8 431.2 397.5 430.3 385.0 C429.5 373.1 428.2 361.0 428.8 350.3 C429.3 340.9 430.1 332.6 433.0 324.1 C436.1 315.1 441.8 305.7 447.4 298.1 C452.6 291.0 460.5 286.6 465.2 279.6 C469.9 272.6 474.3 264.0 475.6 256.3 C476.8 249.4 476.4 242.9 474.1 236.0 C471.2 227.3 462.8 217.5 457.1 209.3 C451.9 201.8 445.3 195.9 441.4 188.4 C437.6 181.1 435.3 173.4 433.6 164.9 C431.7 155.3 432.3 144.1 431.6 133.7"/><path class="hit" d="M434.1 423.8 C432.8 410.8 431.2 397.5 430.3 385.0 C429.5 373.1 428.2 361.0 428.8 350.3 C429.3 340.9 430.1 332.6 433.0 324.1 C436.1 315.1 441.8 305.7 447.4 298.1 C452.6 291.0 460.5 286.6 465.2 279.6 C469.9 272.6 474.3 264.0 475.6 256.3 C476.8 249.4 476.4 242.9 474.1 236.0 C471.2 227.3 462.8 217.5 457.1 209.3 C451.9 201.8 445.3 195.9 441.4 188.4 C437.6 181.1 435.3 173.4 433.6 164.9 C431.7 155.3 432.3 144.1 431.6 133.7"/></g>
+        
+        
+        
+        
+        <g class="line" data-route="voie-3" data-band="6" style="--c:#0055d4;--h:#ffffff"><path class="halo" d="M498.6 417.6 C497.7 406.5 495.8 394.7 495.9 384.2 C496.0 374.7 497.5 364.9 498.8 357.0 C499.8 351.0 499.9 345.6 502.5 341.2 C505.0 337.0 511.1 335.4 513.6 331.1 C516.4 326.5 516.7 320.2 517.7 313.8 C518.9 306.0 519.7 295.9 519.7 287.9 C519.7 281.0 520.0 274.9 518.3 268.6 C516.4 261.7 511.4 255.0 508.2 248.4 C505.2 242.0 500.3 235.5 499.7 229.4 C499.2 224.1 500.1 218.8 503.1 213.9 C507.1 207.3 519.8 201.8 525.1 195.5 C529.2 190.6 531.7 187.4 533.7 180.4 C537.4 167.5 535.3 141.2 536.1 121.7"/><path class="stroke" d="M498.6 417.6 C497.7 406.5 495.8 394.7 495.9 384.2 C496.0 374.7 497.5 364.9 498.8 357.0 C499.8 351.0 499.9 345.6 502.5 341.2 C505.0 337.0 511.1 335.4 513.6 331.1 C516.4 326.5 516.7 320.2 517.7 313.8 C518.9 306.0 519.7 295.9 519.7 287.9 C519.7 281.0 520.0 274.9 518.3 268.6 C516.4 261.7 511.4 255.0 508.2 248.4 C505.2 242.0 500.3 235.5 499.7 229.4 C499.2 224.1 500.1 218.8 503.1 213.9 C507.1 207.3 519.8 201.8 525.1 195.5 C529.2 190.6 531.7 187.4 533.7 180.4 C537.4 167.5 535.3 141.2 536.1 121.7"/><path class="hit" d="M498.6 417.6 C497.7 406.5 495.8 394.7 495.9 384.2 C496.0 374.7 497.5 364.9 498.8 357.0 C499.8 351.0 499.9 345.6 502.5 341.2 C505.0 337.0 511.1 335.4 513.6 331.1 C516.4 326.5 516.7 320.2 517.7 313.8 C518.9 306.0 519.7 295.9 519.7 287.9 C519.7 281.0 520.0 274.9 518.3 268.6 C516.4 261.7 511.4 255.0 508.2 248.4 C505.2 242.0 500.3 235.5 499.7 229.4 C499.2 224.1 500.1 218.8 503.1 213.9 C507.1 207.3 519.8 201.8 525.1 195.5 C529.2 190.6 531.7 187.4 533.7 180.4 C537.4 167.5 535.3 141.2 536.1 121.7"/></g>
+        
+        
+        
+        
+        <g class="line" data-route="voie-4" data-band="6" style="--c:#0055d4;--h:#ffffff"><path class="halo" d="M565.6 415.1 C566.5 398.8 567.7 380.8 568.2 366.2 C568.6 354.3 569.1 346.7 568.6 333.9 C567.8 314.9 564.0 286.9 562.0 263.7 C560.1 241.0 558.8 215.7 556.9 196.2 C555.4 181.3 554.6 167.7 552.2 156.8 C550.4 148.7 548.3 142.2 545.4 136.1 C542.8 130.7 539.2 126.5 536.1 121.7"/><path class="stroke" d="M565.6 415.1 C566.5 398.8 567.7 380.8 568.2 366.2 C568.6 354.3 569.1 346.7 568.6 333.9 C567.8 314.9 564.0 286.9 562.0 263.7 C560.1 241.0 558.8 215.7 556.9 196.2 C555.4 181.3 554.6 167.7 552.2 156.8 C550.4 148.7 548.3 142.2 545.4 136.1 C542.8 130.7 539.2 126.5 536.1 121.7"/><path class="hit" d="M565.6 415.1 C566.5 398.8 567.7 380.8 568.2 366.2 C568.6 354.3 569.1 346.7 568.6 333.9 C567.8 314.9 564.0 286.9 562.0 263.7 C560.1 241.0 558.8 215.7 556.9 196.2 C555.4 181.3 554.6 167.7 552.2 156.8 C550.4 148.7 548.3 142.2 545.4 136.1 C542.8 130.7 539.2 126.5 536.1 121.7"/></g>
+        
+        
+        
+        
+        <g class="line" data-route="voie-5" data-band="?" style="--c:#cccccc;--h:#1a1a1a"><path class="halo dotted" d="M623.5 370.1 C618.2 347.2 610.7 320.5 607.6 301.3 C605.4 287.8 605.5 277.8 604.3 266.2 C603.1 254.8 602.0 244.6 600.3 232.2 C598.3 217.2 595.6 199.5 592.8 182.8 C589.9 165.6 586.3 147.9 583.0 130.5"/><path class="stroke dotted" d="M623.5 370.1 C618.2 347.2 610.7 320.5 607.6 301.3 C605.4 287.8 605.5 277.8 604.3 266.2 C603.1 254.8 602.0 244.6 600.3 232.2 C598.3 217.2 595.6 199.5 592.8 182.8 C589.9 165.6 586.3 147.9 583.0 130.5"/><path class="hit" d="M623.5 370.1 C618.2 347.2 610.7 320.5 607.6 301.3 C605.4 287.8 605.5 277.8 604.3 266.2 C603.1 254.8 602.0 244.6 600.3 232.2 C598.3 217.2 595.6 199.5 592.8 182.8 C589.9 165.6 586.3 147.9 583.0 130.5"/></g>
+        <g class="line common" data-route="voie-5" data-band="?" style="--c:#cccccc;--h:#1a1a1a"><path class="halo" d="M620.5 406.7 C621.5 394.5 621.9 383.4 623.5 370.1"/><path class="stroke" d="M620.5 406.7 C621.5 394.5 621.9 383.4 623.5 370.1"/></g>
+        
+        
+        
+        
+        <g class="line" data-route="voie-6" data-band="?" style="--c:#cccccc;--h:#1a1a1a"><path class="halo dotted" d="M620.5 406.7 C621.5 394.5 621.9 383.4 623.5 370.1 C625.4 354.0 630.4 334.5 631.7 316.7 C633.0 299.1 632.5 281.6 631.2 263.7 C629.9 245.1 627.4 227.5 623.5 207.0 C618.8 182.2 610.1 152.7 603.4 125.5"/><path class="stroke dotted" d="M620.5 406.7 C621.5 394.5 621.9 383.4 623.5 370.1 C625.4 354.0 630.4 334.5 631.7 316.7 C633.0 299.1 632.5 281.6 631.2 263.7 C629.9 245.1 627.4 227.5 623.5 207.0 C618.8 182.2 610.1 152.7 603.4 125.5"/><path class="hit" d="M620.5 406.7 C621.5 394.5 621.9 383.4 623.5 370.1 C625.4 354.0 630.4 334.5 631.7 316.7 C633.0 299.1 632.5 281.6 631.2 263.7 C629.9 245.1 627.4 227.5 623.5 207.0 C618.8 182.2 610.1 152.7 603.4 125.5"/></g>
+        
+        
+        
+        
+        <g class="line" data-route="voie-7" data-band="6" style="--c:#0055d4;--h:#ffffff"><path class="halo" d="M688.7 403.0 C688.4 392.6 688.7 381.0 687.7 371.7 C686.9 364.1 686.5 357.9 683.9 351.2 C681.0 343.8 675.6 337.4 670.2 329.7 C663.6 320.3 651.7 311.1 646.8 299.3 C641.6 286.6 643.0 271.1 641.1 255.6 C638.9 238.0 636.5 216.9 634.6 199.1 C632.9 183.4 631.7 169.4 630.3 154.6"/><path class="stroke" d="M688.7 403.0 C688.4 392.6 688.7 381.0 687.7 371.7 C686.9 364.1 686.5 357.9 683.9 351.2 C681.0 343.8 675.6 337.4 670.2 329.7 C663.6 320.3 651.7 311.1 646.8 299.3 C641.6 286.6 643.0 271.1 641.1 255.6 C638.9 238.0 636.5 216.9 634.6 199.1 C632.9 183.4 631.7 169.4 630.3 154.6"/><path class="hit" d="M688.7 403.0 C688.4 392.6 688.7 381.0 687.7 371.7 C686.9 364.1 686.5 357.9 683.9 351.2 C681.0 343.8 675.6 337.4 670.2 329.7 C663.6 320.3 651.7 311.1 646.8 299.3 C641.6 286.6 643.0 271.1 641.1 255.6 C638.9 238.0 636.5 216.9 634.6 199.1 C632.9 183.4 631.7 169.4 630.3 154.6"/></g>
+        
+        
+        
+        
+        <g class="line" data-route="voie-8" data-band="6" style="--c:#0055d4;--h:#ffffff"><path class="halo" d="M719.8 408.9 C717.9 393.6 716.1 381.5 714.0 363.1 C710.8 334.8 705.3 281.5 703.0 255.6 C701.7 240.9 700.6 231.2 700.4 221.1 C700.2 213.1 699.8 206.5 701.2 199.6 C702.6 192.8 705.0 186.5 708.9 180.0 C713.7 172.0 721.9 164.3 729.6 156.0 C748.0 136.3 732.0 115.9 733.3 103.8 C734.0 97.4 734.7 94.0 735.4 89.1"/><path class="stroke" d="M719.8 408.9 C717.9 393.6 716.1 381.5 714.0 363.1 C710.8 334.8 705.3 281.5 703.0 255.6 C701.7 240.9 700.6 231.2 700.4 221.1 C700.2 213.1 699.8 206.5 701.2 199.6 C702.6 192.8 705.0 186.5 708.9 180.0 C713.7 172.0 721.9 164.3 729.6 156.0 C748.0 136.3 732.0 115.9 733.3 103.8 C734.0 97.4 734.7 94.0 735.4 89.1"/><path class="hit" d="M719.8 408.9 C717.9 393.6 716.1 381.5 714.0 363.1 C710.8 334.8 705.3 281.5 703.0 255.6 C701.7 240.9 700.6 231.2 700.4 221.1 C700.2 213.1 699.8 206.5 701.2 199.6 C702.6 192.8 705.0 186.5 708.9 180.0 C713.7 172.0 721.9 164.3 729.6 156.0 C748.0 136.3 732.0 115.9 733.3 103.8 C734.0 97.4 734.7 94.0 735.4 89.1"/></g>
+        
+        
+        
+        
+        <g class="line" data-route="voie-9" data-band="6" style="--c:#0055d4;--h:#ffffff"><path class="halo" d="M753.3 404.1 C749.2 378.7 743.9 349.7 740.9 328.0 C738.7 311.7 736.6 297.5 736.1 285.3 C735.7 276.2 735.5 268.9 736.9 261.4 C738.2 254.5 740.6 248.4 743.6 242.0 C746.8 235.0 753.3 228.1 755.9 221.2 C758.2 215.2 759.3 211.0 759.2 203.1 C759.0 188.3 749.7 158.8 745.5 138.8 C741.8 121.1 738.8 105.7 735.4 89.1"/><path class="stroke" d="M753.3 404.1 C749.2 378.7 743.9 349.7 740.9 328.0 C738.7 311.7 736.6 297.5 736.1 285.3 C735.7 276.2 735.5 268.9 736.9 261.4 C738.2 254.5 740.6 248.4 743.6 242.0 C746.8 235.0 753.3 228.1 755.9 221.2 C758.2 215.2 759.3 211.0 759.2 203.1 C759.0 188.3 749.7 158.8 745.5 138.8 C741.8 121.1 738.8 105.7 735.4 89.1"/><path class="hit" d="M753.3 404.1 C749.2 378.7 743.9 349.7 740.9 328.0 C738.7 311.7 736.6 297.5 736.1 285.3 C735.7 276.2 735.5 268.9 736.9 261.4 C738.2 254.5 740.6 248.4 743.6 242.0 C746.8 235.0 753.3 228.1 755.9 221.2 C758.2 215.2 759.3 211.0 759.2 203.1 C759.0 188.3 749.7 158.8 745.5 138.8 C741.8 121.1 738.8 105.7 735.4 89.1"/></g>
+        
+        
+        
+        
+        <g class="line dashed" data-route="voie-10" data-band="7" style="--c:#ff6600;--h:#ffffff"><path class="halo" d="M772.3 396.5 C769.5 354.8 767.6 303.5 763.9 271.3 C761.6 250.8 758.6 237.9 755.9 221.2"/><path class="stroke" d="M772.3 396.5 C769.5 354.8 767.6 303.5 763.9 271.3 C761.6 250.8 758.6 237.9 755.9 221.2"/><path class="hit" d="M772.3 396.5 C769.5 354.8 767.6 303.5 763.9 271.3 C761.6 250.8 758.6 237.9 755.9 221.2"/></g>
+        <g class="line common" data-route="voie-10" data-band="7" style="--c:#0055d4;--h:#ffffff"><path class="halo" d="M755.9 221.2 C758.2 215.2 759.3 211.0 759.2 203.1 C759.0 188.3 749.7 158.8 745.5 138.8 C741.8 121.1 738.8 105.7 735.4 89.1"/><path class="stroke" d="M755.9 221.2 C758.2 215.2 759.3 211.0 759.2 203.1 C759.0 188.3 749.7 158.8 745.5 138.8 C741.8 121.1 738.8 105.7 735.4 89.1"/></g>
+        
+        
+        
+        
+        <g class="line" data-route="voie-11" data-band="6" style="--c:#0055d4;--h:#ffffff"><path class="halo" d="M783.1 393.2 C783.0 381.4 782.9 369.2 782.9 357.8 C782.9 347.1 783.0 336.6 783.2 326.9 C783.4 318.1 783.8 310.6 784.0 302.0 C784.2 292.7 786.0 281.9 784.4 272.8 C782.9 264.2 777.2 257.6 775.1 248.8 C772.7 238.6 773.3 226.3 771.7 215.0 C770.1 203.5 768.0 191.8 765.6 180.3 C763.2 168.8 760.1 157.5 757.4 146.2"/><path class="stroke" d="M783.1 393.2 C783.0 381.4 782.9 369.2 782.9 357.8 C782.9 347.1 783.0 336.6 783.2 326.9 C783.4 318.1 783.8 310.6 784.0 302.0 C784.2 292.7 786.0 281.9 784.4 272.8 C782.9 264.2 777.2 257.6 775.1 248.8 C772.7 238.6 773.3 226.3 771.7 215.0 C770.1 203.5 768.0 191.8 765.6 180.3 C763.2 168.8 760.1 157.5 757.4 146.2"/><path class="hit" d="M783.1 393.2 C783.0 381.4 782.9 369.2 782.9 357.8 C782.9 347.1 783.0 336.6 783.2 326.9 C783.4 318.1 783.8 310.6 784.0 302.0 C784.2 292.7 786.0 281.9 784.4 272.8 C782.9 264.2 777.2 257.6 775.1 248.8 C772.7 238.6 773.3 226.3 771.7 215.0 C770.1 203.5 768.0 191.8 765.6 180.3 C763.2 168.8 760.1 157.5 757.4 146.2"/></g>
+        
+        
+        
+        
+        <g class="line" data-route="voie-12" data-band="7" style="--c:#ff6600;--h:#ffffff"><path class="halo" d="M912.4 325.1 C908.8 289.0 904.3 246.9 901.5 216.7 C899.5 195.0 897.4 178.1 896.9 160.7 C896.4 145.7 897.4 132.6 897.7 118.5"/><path class="stroke" d="M912.4 325.1 C908.8 289.0 904.3 246.9 901.5 216.7 C899.5 195.0 897.4 178.1 896.9 160.7 C896.4 145.7 897.4 132.6 897.7 118.5"/><path class="hit" d="M912.4 325.1 C908.8 289.0 904.3 246.9 901.5 216.7 C899.5 195.0 897.4 178.1 896.9 160.7 C896.4 145.7 897.4 132.6 897.7 118.5"/></g>
+        
+        
+        
+        
+        <g class="line" data-route="voie-13" data-band="7" style="--c:#ff6600;--h:#ffffff"><path class="halo" d="M935.1 327.2 C932.5 301.9 929.2 271.8 927.3 251.3 C926.0 237.3 924.6 225.1 924.5 216.0 C924.5 210.3 923.9 206.7 925.4 202.1 C927.1 196.7 933.4 192.7 935.5 186.0 C938.3 177.0 937.1 163.9 937.4 152.3 C937.7 139.9 937.7 125.9 937.3 113.9 C936.9 103.4 936.0 94.1 935.4 84.1"/><path class="stroke" d="M935.1 327.2 C932.5 301.9 929.2 271.8 927.3 251.3 C926.0 237.3 924.6 225.1 924.5 216.0 C924.5 210.3 923.9 206.7 925.4 202.1 C927.1 196.7 933.4 192.7 935.5 186.0 C938.3 177.0 937.1 163.9 937.4 152.3 C937.7 139.9 937.7 125.9 937.3 113.9 C936.9 103.4 936.0 94.1 935.4 84.1"/><path class="hit" d="M935.1 327.2 C932.5 301.9 929.2 271.8 927.3 251.3 C926.0 237.3 924.6 225.1 924.5 216.0 C924.5 210.3 923.9 206.7 925.4 202.1 C927.1 196.7 933.4 192.7 935.5 186.0 C938.3 177.0 937.1 163.9 937.4 152.3 C937.7 139.9 937.7 125.9 937.3 113.9 C936.9 103.4 936.0 94.1 935.4 84.1"/></g>
+        
+        
+        
+        
+        <g class="line" data-route="voie-14" data-band="7" style="--c:#ff6600;--h:#ffffff"><path class="halo" d="M949.6 326.5 C948.5 302.1 946.0 274.0 946.4 253.3 C946.7 238.0 948.7 225.3 949.8 213.4 C950.7 203.6 951.9 196.1 952.3 186.9 C952.8 177.0 952.6 166.6 952.4 155.7 C952.2 144.0 951.2 131.2 951.1 119.1 C951.0 107.1 951.4 95.4 951.6 83.6"/><path class="stroke" d="M949.6 326.5 C948.5 302.1 946.0 274.0 946.4 253.3 C946.7 238.0 948.7 225.3 949.8 213.4 C950.7 203.6 951.9 196.1 952.3 186.9 C952.8 177.0 952.6 166.6 952.4 155.7 C952.2 144.0 951.2 131.2 951.1 119.1 C951.0 107.1 951.4 95.4 951.6 83.6"/><path class="hit" d="M949.6 326.5 C948.5 302.1 946.0 274.0 946.4 253.3 C946.7 238.0 948.7 225.3 949.8 213.4 C950.7 203.6 951.9 196.1 952.3 186.9 C952.8 177.0 952.6 166.6 952.4 155.7 C952.2 144.0 951.2 131.2 951.1 119.1 C951.0 107.1 951.4 95.4 951.6 83.6"/></g>
+        
+        
+        
+        
+        <g class="line border dashed" data-route="voisine-nouvelle-frontiere-31" data-band="7" style="--c:#ff6600;--h:#ffffff"><path class="halo" d="M53.9 508.6 C52.9 490.1 51.1 471.0 50.9 453.1 C50.7 436.5 51.9 420.3 52.5 405.1 C53.0 391.4 52.6 378.8 54.2 366.0 C55.7 353.6 57.0 341.6 61.7 329.6 C66.9 316.1 78.7 302.5 85.6 289.7 C91.7 278.4 98.5 268.4 101.6 256.9 C104.7 245.3 104.0 232.9 104.0 220.5 C104.0 207.4 102.9 194.7 101.6 180.2 C100.1 163.1 97.3 143.1 95.1 124.6"/><path class="stroke" d="M53.9 508.6 C52.9 490.1 51.1 471.0 50.9 453.1 C50.7 436.5 51.9 420.3 52.5 405.1 C53.0 391.4 52.6 378.8 54.2 366.0 C55.7 353.6 57.0 341.6 61.7 329.6 C66.9 316.1 78.7 302.5 85.6 289.7 C91.7 278.4 98.5 268.4 101.6 256.9 C104.7 245.3 104.0 232.9 104.0 220.5 C104.0 207.4 102.9 194.7 101.6 180.2 C100.1 163.1 97.3 143.1 95.1 124.6"/><path class="hit" d="M53.9 508.6 C52.9 490.1 51.1 471.0 50.9 453.1 C50.7 436.5 51.9 420.3 52.5 405.1 C53.0 391.4 52.6 378.8 54.2 366.0 C55.7 353.6 57.0 341.6 61.7 329.6 C66.9 316.1 78.7 302.5 85.6 289.7 C91.7 278.4 98.5 268.4 101.6 256.9 C104.7 245.3 104.0 232.9 104.0 220.5 C104.0 207.4 102.9 194.7 101.6 180.2 C100.1 163.1 97.3 143.1 95.1 124.6"/></g>
+        
+        
+        
         
         
       </svg>
       
       
+      <span class="grade-tag" data-route="voie-0" data-band="?" style="left:21.510%;top:78.450%;--c:#cccccc;--h:#1a1a1a" aria-hidden="true">?</span>
+      <span class="grade-tag" data-route="voie-1" data-band="6" style="left:35.469%;top:60.996%;--c:#0055d4;--h:#ffffff" aria-hidden="true">6b&#43;</span>
+      <span class="grade-tag" data-route="voie-2" data-band="?" style="left:46.641%;top:54.140%;--c:#cccccc;--h:#1a1a1a" aria-hidden="true">?</span>
+      <span class="grade-tag" data-route="voie-3" data-band="6" style="left:51.673%;top:51.512%;--c:#0055d4;--h:#ffffff" aria-hidden="true">6c</span>
+      <span class="grade-tag" data-route="voie-4" data-band="6" style="left:56.223%;top:51.929%;--c:#0055d4;--h:#ffffff" aria-hidden="true">6a</span>
+      <span class="grade-tag" data-route="voie-5" data-band="?" style="left:60.535%;top:54.506%;--c:#cccccc;--h:#1a1a1a" aria-hidden="true">?</span>
+      <span class="grade-tag" data-route="voie-6" data-band="?" style="left:63.130%;top:59.410%;--c:#cccccc;--h:#1a1a1a" aria-hidden="true">?</span>
+      <span class="grade-tag" data-route="voie-7" data-band="6" style="left:66.060%;top:61.550%;--c:#0055d4;--h:#ffffff" aria-hidden="true">6a</span>
+      <span class="grade-tag" data-route="voie-8" data-band="6" style="left:70.187%;top:47.410%;--c:#0055d4;--h:#ffffff" aria-hidden="true">6c</span>
+      <span class="grade-tag" data-route="voie-9" data-band="6" style="left:73.520%;top:53.450%;--c:#0055d4;--h:#ffffff" aria-hidden="true">6b&#43;</span>
+      <span class="grade-tag" data-route="voie-10" data-band="7" style="left:76.600%;top:57.340%;--c:#ff6600;--h:#ffffff" aria-hidden="true">7a</span>
+      <span class="grade-tag" data-route="voie-11" data-band="6" style="left:79.190%;top:54.530%;--c:#0055d4;--h:#ffffff" aria-hidden="true">6a&#43;</span>
+      <span class="grade-tag" data-route="voie-12" data-band="7" style="left:90.199%;top:43.268%;--c:#ff6600;--h:#ffffff" aria-hidden="true">7b</span>
+      <span class="grade-tag" data-route="voie-13" data-band="7" style="left:93.243%;top:37.384%;--c:#ff6600;--h:#ffffff" aria-hidden="true">7a&#43;</span>
+      <span class="grade-tag" data-route="voie-14" data-band="7" style="left:94.917%;top:42.813%;--c:#ff6600;--h:#ffffff" aria-hidden="true">7b</span>
       
       
+      
+      
+      <a class="badge" href="#voie-0" data-route="voie-0" data-band="?" style="left:21.490%;top:86.250%;--c:#cccccc;--h:#1a1a1a" aria-label="voie 0 — Projet">0</a>
+      
+      <svg class="relay" data-route="voie-1" data-band="6" data-belay="chaine" style="left:33.900%;top:37.630%" aria-hidden="true" focusable="false"><use href="#bel-chaine"/></svg>
+      <a class="badge" href="#voie-1" data-route="voie-1" data-band="6" style="left:37.440%;top:83.420%;--c:#0055d4;--h:#ffffff" aria-label="voie 1 — Vuvuzela">1</a>
+      
+      
+      <a class="badge" href="#voie-2" data-route="voie-2" data-band="?" style="left:43.410%;top:82.610%;--c:#cccccc;--h:#1a1a1a" aria-label="voie 2 — Projet">2</a>
+      
+      <svg class="relay" data-route="voie-3" data-band="6" data-belay="chaine" style="left:53.610%;top:23.720%" aria-hidden="true" focusable="false"><use href="#bel-chaine"/></svg>
+      <a class="badge" href="#voie-3" data-route="voie-3" data-band="6" style="left:49.860%;top:81.410%;--c:#0055d4;--h:#ffffff" aria-label="voie 3 — Via Suzanne">3</a>
+      
+      
+      <a class="badge" href="#voie-4" data-route="voie-4" data-band="6" style="left:56.560%;top:80.920%;--c:#0055d4;--h:#ffffff" aria-label="voie 4 — Gasp&#39;avenue">4</a>
+      
+      
+      <a class="badge" href="#voie-5" data-route="voie-5" data-band="?" style="left:61.990%;top:82.710%;--c:#cccccc;--h:#1a1a1a" aria-label="voie 5 — Projet">5</a>
+      <a class="badge recall" href="#voie-5" data-route="voie-5" data-band="?" tabindex="-1" aria-hidden="true" style="left:60.259%;top:48.841%;--c:#cccccc;--h:#1a1a1a">5</a>
+      <svg class="relay" data-route="voie-6" data-band="?" data-belay="chaine" style="left:60.340%;top:24.460%" aria-hidden="true" focusable="false"><use href="#bel-chaine"/></svg>
+      <a class="badge" href="#voie-6" data-route="voie-6" data-band="?" style="left:62.020%;top:88.890%;--c:#cccccc;--h:#1a1a1a" aria-label="voie 6 — Projet">6</a>
+      
+      <svg class="relay" data-route="voie-7" data-band="6" data-belay="chaine" style="left:63.030%;top:30.130%" aria-hidden="true" focusable="false"><use href="#bel-chaine"/></svg>
+      <a class="badge" href="#voie-7" data-route="voie-7" data-band="6" style="left:68.610%;top:82.330%;--c:#0055d4;--h:#ffffff" aria-label="voie 7 — Babord toute">7</a>
+      
+      <svg class="relay" data-route="voie-8" data-band="6" data-belay="chaine" style="left:73.540%;top:17.370%" aria-hidden="true" focusable="false"><use href="#bel-chaine"/></svg>
+      <a class="badge" href="#voie-8" data-route="voie-8" data-band="6" style="left:71.770%;top:83.400%;--c:#0055d4;--h:#ffffff" aria-label="voie 8 — SAV">8</a>
+      
+      
+      <a class="badge" href="#voie-9" data-route="voie-9" data-band="6" style="left:75.310%;top:82.110%;--c:#0055d4;--h:#ffffff" aria-label="voie 9 — 3 en 1">9</a>
+      
+      
+      <a class="badge" href="#voie-10" data-route="voie-10" data-band="7" style="left:76.390%;top:63.830%;--c:#ff6600;--h:#ffffff" aria-label="voie 10 — Mobylette">10</a>
+      
+      <svg class="relay" data-route="voie-11" data-band="6" data-belay="chaine" style="left:75.740%;top:28.490%" aria-hidden="true" focusable="false"><use href="#bel-chaine"/></svg>
+      <a class="badge" href="#voie-11" data-route="voie-11" data-band="6" style="left:78.310%;top:76.650%;--c:#0055d4;--h:#ffffff" aria-label="voie 11 — La relève">11</a>
+      
+      <svg class="relay" data-route="voie-12" data-band="7" data-belay="chaine" style="left:89.770%;top:23.100%" aria-hidden="true" focusable="false"><use href="#bel-chaine"/></svg>
+      <a class="badge" href="#voie-12" data-route="voie-12" data-band="7" style="left:91.000%;top:65.780%;--c:#ff6600;--h:#ffffff" aria-label="voie 12 — Faux départ">12</a>
+      
+      <svg class="relay" data-route="voie-13" data-band="7" data-belay="chaine" style="left:93.540%;top:16.400%" aria-hidden="true" focusable="false"><use href="#bel-chaine"/></svg>
+      <a class="badge" href="#voie-13" data-route="voie-13" data-band="7" style="left:93.410%;top:65.710%;--c:#ff6600;--h:#ffffff" aria-label="voie 13 — Water lilly">13</a>
+      
+      <svg class="relay" data-route="voie-14" data-band="7" data-belay="chaine" style="left:95.160%;top:16.290%" aria-hidden="true" focusable="false"><use href="#bel-chaine"/></svg>
+      <a class="badge" href="#voie-14" data-route="voie-14" data-band="7" style="left:95.480%;top:65.600%;--c:#ff6600;--h:#ffffff" aria-label="voie 14 — Opéra baston">14</a>
+      
+      
+      <a class="badge border" href="nouvelle-frontiere.html#voie-31" data-route="voisine-nouvelle-frontiere-31" data-band="7" style="left:5.570%;top:97.170%;--c:#ff6600;--h:#ffffff" aria-label="voie N31 — La belle époque">N31</a>
       
       
       
       <button type="button" class="zoom-btn js-only" data-zoom hidden aria-label="Agrandir la photo" title="Agrandir la photo"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
     </div>
     
+    <p class="legend-link"><a href="../legende.html">Légende</a></p>
     
-    
+    <p class="neighbors">Voies voisines : <a href="nouvelle-frontiere.html#voie-31">N31 La belle époque, 7a — Nouvelle Frontière</a></p>
   </figure>
 
 
   </div>
   <div class="sector-list">
-  
+  <p class="hint js-only"><span class="hint-touch">Touchez une voie pour voir ses infos, appui long pour la retrouver dans la liste.</span><span class="hint-fine">Survolez une voie pour voir ses infos, cliquez pour la mettre en évidence.</span></p>
 
   <div class="routes-area">
   <ol class="routes">
     
-    <li class="route" id="voie-0" data-route="voie-0" data-band="7" style="--c:#ff6600;--t:#000000">
+    <li class="route has-line is-project" id="voie-0" data-route="voie-0" data-uid="vtrl3774lyo7" data-band="?" style="--c:#cccccc;--t:#000000">
       <div class="route-head">
         <span class="route-num">0</span>
-        <h2 class="route-name">La belle époque</h2>
-        <span class="grade" style="--c:#ff6600;--t:#000000">7a</span>
+        <h2 class="route-name">Projet</h2>
+        <span class="grade" style="--c:#cccccc;--t:#000000">?</span>
       </div>
-      <p class="route-desc">(Voie 31 du secteur &quot;Nouvelle Frontière&quot;)</p>
+      <p class="route-desc">Projet à équiper</p>
       
       
       <p class="route-foot"><span class="route-opener"></span></p>
     </li>
 
-    <li class="route" id="voie-1" data-route="voie-1" data-band="6" style="--c:#0055d4;--t:#ffffff">
+    <li class="route has-line" id="voie-1" data-route="voie-1" data-uid="v5jgmu3fdt77" data-band="6" style="--c:#0055d4;--t:#ffffff">
       <div class="route-head">
         <span class="route-num">1</span>
         <h2 class="route-name">Vuvuzela</h2>
@@ -156,9 +305,21 @@
       <p class="route-foot"><span class="route-opener">Gilles Deschamps</span></p>
     </li>
 
-    <li class="route" id="voie-2" data-route="voie-2" data-band="6" style="--c:#0055d4;--t:#ffffff">
+    <li class="route has-line is-project" id="voie-2" data-route="voie-2" data-uid="vjmtuvnmxwgo" data-band="?" style="--c:#cccccc;--t:#000000">
       <div class="route-head">
         <span class="route-num">2</span>
+        <h2 class="route-name">Projet</h2>
+        <span class="grade" style="--c:#cccccc;--t:#000000">?</span>
+      </div>
+      
+      
+      
+      <p class="route-foot"><span class="route-opener"></span></p>
+    </li>
+
+    <li class="route has-line" id="voie-3" data-route="voie-3" data-uid="vuwaz2pwoww2" data-band="6" style="--c:#0055d4;--t:#ffffff">
+      <div class="route-head">
+        <span class="route-num">3</span>
         <h2 class="route-name">Via Suzanne</h2>
         <span class="grade" style="--c:#0055d4;--t:#ffffff">6c</span>
       </div>
@@ -168,9 +329,46 @@
       <p class="route-foot"><span class="route-opener">Gilles Deschamps</span></p>
     </li>
 
-    <li class="route" id="voie-3" data-route="voie-3" data-band="6" style="--c:#0055d4;--t:#ffffff">
+    <li class="route has-line" id="voie-4" data-route="voie-4" data-uid="v4bxofnwj2rq" data-band="6" style="--c:#0055d4;--t:#ffffff">
       <div class="route-head">
-        <span class="route-num">3</span>
+        <span class="route-num">4</span>
+        <h2 class="route-name">Gasp&#39;avenue</h2>
+        <span class="grade" style="--c:#0055d4;--t:#ffffff">6a</span>
+      </div>
+      <p class="route-desc">Il serait dommage de ne pas faire cette belle voie du fait de l’aspect peu engageant du rocher : les prises sont franches, les mouvements</p>
+<p>beaux et agréables.\</p>
+      
+      
+      <p class="route-foot"><span class="route-opener">Jean-Yves Salin</span></p>
+    </li>
+
+    <li class="route has-line is-project" id="voie-5" data-route="voie-5" data-uid="vqpw6ngadasp" data-band="?" style="--c:#cccccc;--t:#000000">
+      <div class="route-head">
+        <span class="route-num">5</span>
+        <h2 class="route-name">Projet</h2>
+        <span class="grade" style="--c:#cccccc;--t:#000000">?</span>
+      </div>
+      
+      
+      
+      <p class="route-foot"><span class="route-opener"></span></p>
+    </li>
+
+    <li class="route has-line is-project" id="voie-6" data-route="voie-6" data-uid="vf2lon6t4zrf" data-band="?" style="--c:#cccccc;--t:#000000">
+      <div class="route-head">
+        <span class="route-num">6</span>
+        <h2 class="route-name">Projet</h2>
+        <span class="grade" style="--c:#cccccc;--t:#000000">?</span>
+      </div>
+      
+      
+      
+      <p class="route-foot"><span class="route-opener"></span></p>
+    </li>
+
+    <li class="route has-line" id="voie-7" data-route="voie-7" data-uid="vkk6bvowczch" data-band="6" style="--c:#0055d4;--t:#ffffff">
+      <div class="route-head">
+        <span class="route-num">7</span>
         <h2 class="route-name">Babord toute</h2>
         <span class="grade" style="--c:#0055d4;--t:#ffffff">6a</span>
       </div>
@@ -180,9 +378,9 @@
       <p class="route-foot"><span class="route-opener">Jean-Yves Salin</span></p>
     </li>
 
-    <li class="route" id="voie-4" data-route="voie-4" data-band="6" style="--c:#0055d4;--t:#ffffff">
+    <li class="route has-line" id="voie-8" data-route="voie-8" data-uid="vyki7emg7iff" data-band="6" style="--c:#0055d4;--t:#ffffff">
       <div class="route-head">
-        <span class="route-num">4</span>
+        <span class="route-num">8</span>
         <h2 class="route-name">SAV</h2>
         <span class="grade" style="--c:#0055d4;--t:#ffffff">6c</span>
       </div>
@@ -192,35 +390,23 @@
       <p class="route-foot"><span class="route-opener">Jean-Yves Salin</span></p>
     </li>
 
-    <li class="route" id="voie-5" data-route="voie-5" data-band="6" style="--c:#0055d4;--t:#ffffff">
+    <li class="route has-line" id="voie-9" data-route="voie-9" data-uid="vhw4mbeqhkh6" data-band="6" style="--c:#0055d4;--t:#ffffff">
       <div class="route-head">
-        <span class="route-num">5</span>
+        <span class="route-num">9</span>
         <h2 class="route-name">3 en 1</h2>
         <span class="grade" style="--c:#0055d4;--t:#ffffff">6b&#43;</span>
       </div>
-      <p class="route-desc">Rocher excellent, belle ligne.</p>
+      <p class="route-desc">Rocher excellent, belle ligne avec une fin où l’on peut soit traverser à gauche, soit passer tout droit !</p>
       
       
       <p class="route-foot"><span class="route-opener">Jean-Yves Salin</span></p>
     </li>
 
-    <li class="route" id="voie-6" data-route="voie-6" data-band="7" style="--c:#ff6600;--t:#000000">
+    <li class="route has-line" id="voie-10" data-route="voie-10" data-uid="v42ac2tf22vy" data-band="7" style="--c:#ff6600;--t:#000000">
       <div class="route-head">
-        <span class="route-num">6</span>
+        <span class="route-num">10</span>
         <h2 class="route-name">Mobylette</h2>
         <span class="grade" style="--c:#ff6600;--t:#000000">7a</span>
-      </div>
-      <p class="route-desc">Variante de la précédente, à essayer en moulinette.</p>
-      
-      
-      <p class="route-foot"><span class="route-opener">Jean-Yves Salin</span></p>
-    </li>
-
-    <li class="route" id="voie-7" data-route="voie-7" data-band="5" style="--c:#008000;--t:#ffffff">
-      <div class="route-head">
-        <span class="route-num">7</span>
-        <h2 class="route-name">Merciki</h2>
-        <span class="grade" style="--c:#008000;--t:#ffffff">5c</span>
       </div>
       <p class="route-desc">Crux pour accéder à l'écaille.</p>
       
@@ -228,9 +414,21 @@
       <p class="route-foot"><span class="route-opener">Jean-Yves Salin</span></p>
     </li>
 
-    <li class="route" id="voie-8" data-route="voie-8" data-band="7" style="--c:#ff6600;--t:#000000">
+    <li class="route has-line" id="voie-11" data-route="voie-11" data-uid="vslelwm6z5j6" data-band="6" style="--c:#0055d4;--t:#ffffff">
       <div class="route-head">
-        <span class="route-num">8</span>
+        <span class="route-num">11</span>
+        <h2 class="route-name">La relève</h2>
+        <span class="grade" style="--c:#0055d4;--t:#ffffff">6a&#43;</span>
+      </div>
+      <p class="route-desc">Départ par l’arête à droite des points. Sortie possible tout droit dans « 3 en 1 » : 6b</p>
+      
+      
+      <p class="route-foot"><span class="route-opener">Jean-Yves Salin</span></p>
+    </li>
+
+    <li class="route has-line" id="voie-12" data-route="voie-12" data-uid="v63ycl6rqik3" data-band="7" style="--c:#ff6600;--t:#000000">
+      <div class="route-head">
+        <span class="route-num">12</span>
         <h2 class="route-name">Faux départ</h2>
         <span class="grade" style="--c:#ff6600;--t:#000000">7b</span>
       </div>
@@ -240,9 +438,9 @@
       <p class="route-foot"><span class="route-opener">Jean-Yves Salin</span></p>
     </li>
 
-    <li class="route" id="voie-9" data-route="voie-9" data-band="7" style="--c:#ff6600;--t:#000000">
+    <li class="route has-line" id="voie-13" data-route="voie-13" data-uid="v54qqjy3ohhw" data-band="7" style="--c:#ff6600;--t:#000000">
       <div class="route-head">
-        <span class="route-num">9</span>
+        <span class="route-num">13</span>
         <h2 class="route-name">Water lilly</h2>
         <span class="grade" style="--c:#ff6600;--t:#000000">7a&#43;</span>
       </div>
@@ -252,9 +450,9 @@
       <p class="route-foot"><span class="route-opener">Gilles Deschamps</span></p>
     </li>
 
-    <li class="route" id="voie-10" data-route="voie-10" data-band="7" style="--c:#ff6600;--t:#000000">
+    <li class="route has-line" id="voie-14" data-route="voie-14" data-uid="vi2kli5nggur" data-band="7" style="--c:#ff6600;--t:#000000">
       <div class="route-head">
-        <span class="route-num">10</span>
+        <span class="route-num">14</span>
         <h2 class="route-name">Opéra baston</h2>
         <span class="grade" style="--c:#ff6600;--t:#000000">7b</span>
       </div>
@@ -279,11 +477,26 @@
     <a class="next" rel="next" href="petit-cirque.html"><span>Secteur suivant →</span> Petit Cirque</a>
   </nav>
 </main>
+<dialog class="log-dialog" data-log-dialog aria-labelledby="log-title" data-l-open="Carnet" data-l-done="Faite" data-l-todo="À faire" data-l-error="Le carnet n&#39;a pas pu être enregistré : ce navigateur manque de place.">
+  <form method="dialog">
+    <h2 id="log-title"></h2>
+    <fieldset><legend class="sr-only">Carnet</legend>
+      <label><input type="radio" name="s" value="done"> Faite</label>
+      <label><input type="radio" name="s" value="todo"> À faire</label>
+      <label><input type="radio" name="s" value=""> Pas dans mon carnet</label>
+    </fieldset>
+    <label class="log-date">Date <input type="date" name="d"></label>
+    <label class="log-note">Note <textarea name="n" rows="3" maxlength="2000"></textarea></label>
+    <p class="log-private">Votre carnet reste sur cet appareil : personne d&#39;autre ne le voit.</p>
+    <p class="log-actions"><button type="button" class="button secondary" data-log-cancel>Annuler</button> <button type="submit" class="button">Enregistrer</button></p>
+  </form>
+</dialog>
 
 <footer class="site-footer">
   <p>Les topos du PNCC · Novembre 2026 · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
   <p><a href="../legende.html">Légende</a></p>
-  <p class="made-with">Réalisé avec <a href="https://github.com/puppetmaster/topos">croquis v0.25.0</a></p>
+  
+  <p class="made-with">Réalisé avec <a href="https://puppetmaster.github.io/topos/">croquis</a></p>
   <p class="offline" role="status" hidden data-offline data-wait="Mise en cache pour l&#39;usage hors ligne…" data-ready="Disponible hors ligne"></p>
 </footer>
 

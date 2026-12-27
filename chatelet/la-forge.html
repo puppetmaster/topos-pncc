@@ -33,7 +33,7 @@
 <script src="../assets/topo.js" defer></script>
 
 </head>
-<body class="sector">
+<body class="sector" data-layout="trail" data-badge="square">
 <a class="skip" href="#main">Aller au contenu</a>
 <header class="site-header">
   <a class="brand" href="../index.html" title="Les topos du PNCC">Les topos du PNCC</a>
@@ -46,7 +46,7 @@
           <li><a href="../arcenant/index.html"><span class="nav-name">Arcenant</span><span class="nav-meta">13 secteurs · 182 voies</span></a></li>
           <li><a href="../bouilland/index.html"><span class="nav-name">Bouilland</span><span class="nav-meta">14 secteurs · 249 voies</span></a></li>
           <li><a href="../chatelet/index.html" aria-current="page"><span class="nav-name">Le Châtelet</span><span class="nav-meta">11 secteurs · 155 voies</span></a></li>
-          <li><a href="../combe-a-la-vieille/index.html"><span class="nav-name">Combe à la Vieille</span><span class="nav-meta">8 secteurs · 234 voies</span></a></li>
+          <li><a href="../combe-a-la-vieille/index.html"><span class="nav-name">Combe à la Vieille</span><span class="nav-meta">8 secteurs · 237 voies</span></a></li>
           
         </ul>
         <a class="nav-panel-index" href="../voies.html">Toutes les voies →</a>
@@ -83,6 +83,7 @@
     <p class="meta">2 voies</p>
     <div class="description"><p>Les autres secteurs du Châtelet sont sur la gauche ; la remontée sur le plateau se fait par la droite.</p>
 </div>
+    
   </header>
 
   <div class="chips" role="group" aria-label="Filtrer par cotation" data-chips>
@@ -137,6 +138,7 @@
       
       <button type="button" class="zoom-btn js-only" data-zoom hidden aria-label="Agrandir la photo" title="Agrandir la photo"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
     </div>
+    
     <p class="legend-link"><a href="../legende.html">Légende</a></p>
     <figcaption>Photo : Matthias Paré</figcaption>
     
@@ -150,7 +152,7 @@
   <div class="routes-area">
   <ol class="routes">
     
-    <li class="route has-line" id="voie-1" data-route="voie-1" data-band="7" style="--c:#ff6600;--t:#000000">
+    <li class="route has-line" id="voie-1" data-route="voie-1" data-uid="vff7lm72r3ll" data-band="7" style="--c:#ff6600;--t:#000000">
       <div class="route-head">
         <span class="route-num">1</span>
         <h2 class="route-name">L’enclume</h2>
@@ -162,7 +164,7 @@
       <p class="route-foot"><span class="route-opener">Hervé Delacourt</span></p>
     </li>
 
-    <li class="route has-line" id="voie-2" data-route="voie-2" data-band="7" style="--c:#ff6600;--t:#000000">
+    <li class="route has-line" id="voie-2" data-route="voie-2" data-uid="vjic3ewqlztp" data-band="7" style="--c:#ff6600;--t:#000000">
       <div class="route-head">
         <span class="route-num">2</span>
         <h2 class="route-name">La Forge</h2>
@@ -189,11 +191,26 @@
     
   </nav>
 </main>
+<dialog class="log-dialog" data-log-dialog aria-labelledby="log-title" data-l-open="Carnet" data-l-done="Faite" data-l-todo="À faire" data-l-error="Le carnet n&#39;a pas pu être enregistré : ce navigateur manque de place.">
+  <form method="dialog">
+    <h2 id="log-title"></h2>
+    <fieldset><legend class="sr-only">Carnet</legend>
+      <label><input type="radio" name="s" value="done"> Faite</label>
+      <label><input type="radio" name="s" value="todo"> À faire</label>
+      <label><input type="radio" name="s" value=""> Pas dans mon carnet</label>
+    </fieldset>
+    <label class="log-date">Date <input type="date" name="d"></label>
+    <label class="log-note">Note <textarea name="n" rows="3" maxlength="2000"></textarea></label>
+    <p class="log-private">Votre carnet reste sur cet appareil : personne d&#39;autre ne le voit.</p>
+    <p class="log-actions"><button type="button" class="button secondary" data-log-cancel>Annuler</button> <button type="submit" class="button">Enregistrer</button></p>
+  </form>
+</dialog>
 
 <footer class="site-footer">
   <p>Les topos du PNCC · Novembre 2026 · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
   <p><a href="../legende.html">Légende</a></p>
-  <p class="made-with">Réalisé avec <a href="https://github.com/puppetmaster/topos">croquis v0.25.0</a></p>
+  
+  <p class="made-with">Réalisé avec <a href="https://puppetmaster.github.io/topos/">croquis</a></p>
   <p class="offline" role="status" hidden data-offline data-wait="Mise en cache pour l&#39;usage hors ligne…" data-ready="Disponible hors ligne"></p>
 </footer>
 
