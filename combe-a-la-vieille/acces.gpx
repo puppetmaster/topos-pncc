@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="Croquis">
+ <metadata>
+  <name>Combe à la Vieille</name>
+ </metadata>
+ <wpt lat="47.11215" lon="4.77767">
+  <name>Parking – Combe à la Vieille</name>
+ </wpt>
+ <wpt lat="47.11685" lon="4.78391">
+  <name>Pied de la falaise – Combe à la Vieille</name>
+ </wpt>
+ <wpt lat="47.11598" lon="4.78203">
+  <name>Combe à la Vieille</name>
+ </wpt>
+</gpx>
