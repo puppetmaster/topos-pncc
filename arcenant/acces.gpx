@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="Croquis">
+ <metadata>
+  <name>Arcenant</name>
+ </metadata>
+ <wpt lat="47.14937" lon="4.82373">
+  <name>Parking – Arcenant</name>
+ </wpt>
+ <wpt lat="47.14842" lon="4.82217">
+  <name>Pied de la falaise – Arcenant</name>
+ </wpt>
+ <wpt lat="47.14835" lon="4.82543">
+  <name>Arcenant</name>
+ </wpt>
+</gpx>
