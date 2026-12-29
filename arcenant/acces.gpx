@@ -12,4 +12,18 @@
  <wpt lat="47.14835" lon="4.82543">
   <name>Arcenant</name>
  </wpt>
+ <trk>
+  <name>Sentier d&#39;approche – Arcenant</name>
+  <trkseg>
+   <trkpt lat="47.14937" lon="4.82373"></trkpt>
+   <trkpt lat="47.14914" lon="4.82408"></trkpt>
+   <trkpt lat="47.14898" lon="4.82465"></trkpt>
+   <trkpt lat="47.14882" lon="4.82476"></trkpt>
+   <trkpt lat="47.14870" lon="4.82473"></trkpt>
+   <trkpt lat="47.14865" lon="4.82504"></trkpt>
+   <trkpt lat="47.14867" lon="4.82526"></trkpt>
+   <trkpt lat="47.14858" lon="4.82547"></trkpt>
+   <trkpt lat="47.14825" lon="4.82539"></trkpt>
+  </trkseg>
+ </trk>
 </gpx>

@@ -68,6 +68,7 @@
   <section class="hero site-hero hero-cover">
     <img class="hero-bg" src="../images/arcenant-vignette-1600.jpg" srcset="../images/arcenant-vignette-800.jpg 800w, ../images/arcenant-vignette-1600.jpg 1600w, ../images/arcenant-vignette-2400.jpg 2400w" sizes="100vw" width="1600" height="2263" alt="" fetchpriority="high">
     <div class="hero-text">
+      <div class="hero-main">
       <nav class="breadcrumb" aria-label="Fil d&#39;Ariane">
     <ol>
       <li><a href="../index.html">Accueil</a></li>
@@ -82,13 +83,26 @@
       </ul>
       <p class="hero-actions"><a class="button" href="../arcenant/les-topos-du-pncc-arcenant.pdf" download type="application/pdf">Télécharger le PDF du site <span class="pdf-size">(7 Mo)</span></a>
         <a class="button ghost" href="https://www.openstreetmap.org/?mlat=47.14835&amp;mlon=4.82543#map=14/47.14835/4.82543" rel="noopener noreferrer">Voir sur la carte</a></p>
+      </div>
+      <div class="hero-facts">
+        
+        <section class="hero-fact" aria-label="Cotations"><ul class="grade-cols" role="img" aria-label="1×3 5×4 29×5 79×6 55×7 8×8 5×? ">
+        <li><span class="gc-col"><span class="gc-n">1</span><span class="gc-bar" style="--h:1;background:#e7b9ff"></span></span><span class="gc-band">3</span></li>
+        <li><span class="gc-col"><span class="gc-n">5</span><span class="gc-bar" style="--h:6;background:#f1d750"></span></span><span class="gc-band">4</span></li>
+        <li><span class="gc-col"><span class="gc-n">29</span><span class="gc-bar" style="--h:37;background:#008000"></span></span><span class="gc-band">5</span></li>
+        <li><span class="gc-col"><span class="gc-n">79</span><span class="gc-bar" style="--h:100;background:#0055d4"></span></span><span class="gc-band">6</span></li>
+        <li><span class="gc-col"><span class="gc-n">55</span><span class="gc-bar" style="--h:70;background:#ff6600"></span></span><span class="gc-band">7</span></li>
+        <li><span class="gc-col"><span class="gc-n">8</span><span class="gc-bar" style="--h:10;background:#800000"></span></span><span class="gc-band">8</span></li>
+        <li><span class="gc-col"><span class="gc-n">5</span><span class="gc-bar" style="--h:6;background:#cccccc"></span></span><span class="gc-band">?</span></li>
+      </ul></section>
+      </div>
     </div>
   </section>
 
   <div class="wrap">
   
   <section class="wx" data-weather data-mode="site" data-lat="47.15" data-lon="4.83" data-az="" data-labels="{&#34;and&#34;:&#34; et &#34;,&#34;bad&#34;:&#34;Mauvaises conditions&#34;,&#34;best&#34;:&#34;au mieux de {0} à {1}&#34;,&#34;comfort&#34;:&#34;Confort&#34;,&#34;condense&#34;:&#34;condensation possible sur le rocher&#34;,&#34;curve&#34;:&#34;Températures de la journée, pluie et meilleur moment&#34;,&#34;dry_at&#34;:&#34;rocher sans doute sec vers {0}&#34;,&#34;estimate&#34;:&#34;La note est une estimation : jugez sur place.&#34;,&#34;fair&#34;:&#34;Conditions moyennes&#34;,&#34;felt&#34;:&#34;ressenti {0}&#34;,&#34;good&#34;:&#34;Bonnes conditions&#34;,&#34;great&#34;:&#34;Très bonnes conditions&#34;,&#34;grip&#34;:&#34;Adhérence&#34;,&#34;hum&#34;:&#34;humidité de l&#39;air {0} %&#34;,&#34;no_rain&#34;:&#34;pas de pluie prévue&#34;,&#34;note&#34;:&#34;note : {0} sur 10&#34;,&#34;points&#34;:&#34;N NE E SE S SO O NO&#34;,&#34;prob&#34;:&#34;risque de pluie {0} %&#34;,&#34;rain_days&#34;:&#34;dernière pluie il y a {0} jours ({1} mm)&#34;,&#34;rain_none&#34;:&#34;pas de pluie depuis une semaine&#34;,&#34;rain_today&#34;:&#34;pluie aujourd&#39;hui ({0} mm)&#34;,&#34;rain_yesterday&#34;:&#34;dernière pluie hier ({0} mm)&#34;,&#34;range&#34;:&#34;de {0} à {1}&#34;,&#34;received&#34;:&#34;reçu à {0}.&#34;,&#34;rock&#34;:&#34;Rocher&#34;,&#34;shade&#34;:&#34;Paroi à l&#39;ombre toute la journée&#34;,&#34;sky&#34;:&#34;Temps&#34;,&#34;sky_clear&#34;:&#34;ciel dégagé&#34;,&#34;sky_cloud&#34;:&#34;ciel couvert&#34;,&#34;sky_fog&#34;:&#34;brouillard&#34;,&#34;sky_part&#34;:&#34;éclaircies&#34;,&#34;sky_rain&#34;:&#34;pluie&#34;,&#34;sky_snow&#34;:&#34;neige&#34;,&#34;sky_storm&#34;:&#34;orage&#34;,&#34;storm&#34;:&#34;Orage annoncé : ne grimpez pas&#34;,&#34;sun&#34;:&#34;Paroi au soleil {0}&#34;,&#34;sun_hint&#34;:&#34;D&#39;après son orientation, sans compter les arbres ni le relief.&#34;,&#34;tomorrow&#34;:&#34;Demain :&#34;,&#34;wet&#34;:&#34;Rocher sans doute mouillé&#34;,&#34;wet_long&#34;:&#34;pas sec avant demain&#34;,&#34;wind&#34;:&#34;vent {0} km/h&#34;}" aria-label="Météo" hidden></section>
-  <div class="facts">
+  <div class="facts facts-grades">
     
     
     <section class="fact fact-grades" aria-labelledby="fact-grades">
@@ -158,7 +172,7 @@
     </li>
     
   </ul>
-  <p class="access-gpx"><a class="button" href="acces.gpx" download type="application/gpx+xml" title="Les points d&#39;accès et le sentier, à ouvrir dans une application de randonnée">Fichier GPX</a></p>
+  <p class="access-gpx"><span>Sentier d&#39;approche : <strong>210 m</strong></span><a class="button" href="acces.gpx" download type="application/gpx+xml" title="Les points d&#39;accès et le sentier, à ouvrir dans une application de randonnée">Fichier GPX</a></p>
 </details>
 
   

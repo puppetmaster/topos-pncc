@@ -12,4 +12,30 @@
  <wpt lat="47.12734" lon="4.78197">
   <name>Bouilland</name>
  </wpt>
+ <trk>
+  <name>Sentier d&#39;approche – Bouilland</name>
+  <trkseg>
+   <trkpt lat="47.12952" lon="4.78329"></trkpt>
+   <trkpt lat="47.12937" lon="4.78321"></trkpt>
+   <trkpt lat="47.12938" lon="4.78309"></trkpt>
+   <trkpt lat="47.12932" lon="4.78303"></trkpt>
+   <trkpt lat="47.12931" lon="4.78272"></trkpt>
+   <trkpt lat="47.12919" lon="4.78252"></trkpt>
+   <trkpt lat="47.12905" lon="4.78228"></trkpt>
+   <trkpt lat="47.12896" lon="4.78232"></trkpt>
+   <trkpt lat="47.12887" lon="4.78231"></trkpt>
+   <trkpt lat="47.12886" lon="4.78217"></trkpt>
+   <trkpt lat="47.12876" lon="4.78210"></trkpt>
+   <trkpt lat="47.12866" lon="4.78197"></trkpt>
+   <trkpt lat="47.12875" lon="4.78209"></trkpt>
+   <trkpt lat="47.12859" lon="4.78203"></trkpt>
+   <trkpt lat="47.12849" lon="4.78199"></trkpt>
+   <trkpt lat="47.12830" lon="4.78190"></trkpt>
+   <trkpt lat="47.12806" lon="4.78192"></trkpt>
+   <trkpt lat="47.12738" lon="4.78208"></trkpt>
+   <trkpt lat="47.12719" lon="4.78221"></trkpt>
+   <trkpt lat="47.12707" lon="4.78228"></trkpt>
+   <trkpt lat="47.12702" lon="4.78216"></trkpt>
+  </trkseg>
+ </trk>
 </gpx>

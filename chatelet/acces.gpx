@@ -6,7 +6,21 @@
  <wpt lat="47.14937" lon="4.82373">
   <name>Parking – Le Châtelet</name>
  </wpt>
+ <wpt lat="47.12033" lon="4.77947">
+  <name>Pied de la falaise – Le Châtelet</name>
+ </wpt>
  <wpt lat="47.12473" lon="4.78157">
   <name>Le Châtelet</name>
  </wpt>
+ <trk>
+  <name>Sentier d&#39;approche – Le Châtelet</name>
+  <trkseg>
+   <trkpt lat="47.12342" lon="4.77858"></trkpt>
+   <trkpt lat="47.12232" lon="4.77862"></trkpt>
+   <trkpt lat="47.12210" lon="4.77884"></trkpt>
+   <trkpt lat="47.12089" lon="4.77894"></trkpt>
+   <trkpt lat="47.12029" lon="4.77903"></trkpt>
+   <trkpt lat="47.12033" lon="4.77947"></trkpt>
+  </trkseg>
+ </trk>
 </gpx>

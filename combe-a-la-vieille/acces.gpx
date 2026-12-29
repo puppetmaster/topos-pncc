@@ -12,4 +12,26 @@
  <wpt lat="47.11598" lon="4.78203">
   <name>Combe à la Vieille</name>
  </wpt>
+ <trk>
+  <name>Sentier d&#39;approche – Combe à la Vieille</name>
+  <trkseg>
+   <trkpt lat="47.11215" lon="4.77767"></trkpt>
+   <trkpt lat="47.11245" lon="4.77886"></trkpt>
+   <trkpt lat="47.11292" lon="4.77951"></trkpt>
+   <trkpt lat="47.11244" lon="4.78053"></trkpt>
+   <trkpt lat="47.11273" lon="4.78071"></trkpt>
+   <trkpt lat="47.11307" lon="4.78050"></trkpt>
+   <trkpt lat="47.11326" lon="4.78052"></trkpt>
+   <trkpt lat="47.11354" lon="4.78076"></trkpt>
+   <trkpt lat="47.11403" lon="4.78112"></trkpt>
+   <trkpt lat="47.11471" lon="4.78158"></trkpt>
+   <trkpt lat="47.11489" lon="4.78141"></trkpt>
+   <trkpt lat="47.11520" lon="4.78146"></trkpt>
+   <trkpt lat="47.11550" lon="4.78174"></trkpt>
+   <trkpt lat="47.11598" lon="4.78203"></trkpt>
+   <trkpt lat="47.11658" lon="4.78220"></trkpt>
+   <trkpt lat="47.11703" lon="4.78242"></trkpt>
+   <trkpt lat="47.11721" lon="4.78236"></trkpt>
+  </trkseg>
+ </trk>
 </gpx>
